@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kestrel | Flagship Standalone E-Ink STEM Tablet & Manim AI Engine</title>
+  <meta name="description" content="Kestrel is a standalone 13.3 E-Ink digital paper tablet featuring handwritten vector canvas, agentic Manim animation generation, SymPy STEM solver, and Obsidian knowledge graphs.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Interactive Background Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#" class="brand-logo">
+      <div class="logo-icon">K</div>
+      <span>KESTREL</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#3d-hero">3D Hardware</a></li>
+      <li><a href="#3d-architecture">Exploded Architecture</a></li>
+      <li><a href="#comparison">Paper Display</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#interactive-sandbox">Interactive Demos</a></li>
+      <li><a href="#specs">Specs</a></li>
+      <li><a href="#pricing">Pre-Order</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle-btn" id="theme-switcher">
+        <i class="fa-solid fa-sun" id="theme-icon"></i>
+        <span id="theme-text">Paper Mode</span>
+      </button>
+      <a href="#pricing" class="btn-primary">Pre-Order Kestrel</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH MULTI-LAYER 3D PARALLAX ROLLING STAGE -->
+  <section class="hero-section" id="3d-hero">
+    <div class="hero-header">
+      <div class="badge-tag">
+        <i class="fa-solid fa-cube"></i> Standalone E-Ink STEM Hardware
+      </div>
+      <h1>
+        Write Math by Hand. <br>
+        <span class="gradient-text">Watch AI Animate it in 3D.</span>
+      </h1>
+      <p>
+        The world's first infinite vector paper tablet backed by a self-healing LangGraph multi-agent network. Turn equations into 60FPS Manim tutorials instantly.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#interactive-sandbox" class="btn-primary">
+          <i class="fa-solid fa-play"></i> Try Interactive Demos
+        </a>
+        <a href="#3d-architecture" class="btn-secondary">
+          <i class="fa-solid fa-layer-group"></i> View Exploded View
+        </a>
+      </div>
+    </div>
+
+    <!-- MULTI-LAYER 3D ROLLING PARALLAX STAGE -->
+    <div class="parallax-stage" id="parallax-stage">
+      
+      <!-- Background 3D Wireframe Prism Layer -->
+      <div class="wireframe-cube-3d"></div>
+
+      <!-- Floating 3D STEM Cards in Depth Layers -->
+      <div class="floating-3d-card card-layer-1" id="card-1">
+        <i class="fa-solid fa-square-root-variable" style="color: var(--accent-cyan);"></i>
+        <span>\int e^{-x^2} dx = \frac{\sqrt{\pi}}{2}</span>
+      </div>
+
+      <div class="floating-3d-card card-layer-2" id="card-2">
+        <i class="fa-solid fa-robot" style="color: var(--accent-purple);"></i>
+        <span>CodeGen Agent • Self-Healing CI Clean</span>
+      </div>
+
+      <div class="floating-3d-card card-layer-3" id="card-3">
+        <i class="fa-solid fa-diagram-project" style="color: var(--accent-amber);"></i>
+        <span>Obsidian Tags • #calculus #physics</span>
+      </div>
+
+      <!-- 3D Rolling Tablet Hardware Frame -->
+      <div class="tablet-3d-wrapper" id="tablet-3d">
+        <div class="tablet-chassis">
+          <div class="tablet-screen-frame">
+            <img src="assets/hero_tablet.png" alt="Kestrel E-Ink STEM Tablet Preview" class="tablet-display-img">
+            <div class="tablet-glare-overlay" id="tablet-glare"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Stylus Pen Floating Layer -->
+      <div class="stylus-3d-wrapper" id="stylus-3d">
+        <img src="assets/stylus_3d.png" alt="Wacom EMR Stylus" class="stylus-img">
+      </div>
+
+    </div>
+    
+    <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 24px; font-family: var(--font-mono);">
+      <i class="fa-solid fa-hand-pointer"></i> Move cursor or scroll to roll 3D hardware depth perspective
+    </p>
+
+    <!-- KEY PERFORMANCE METRICS COUNTER STRIP -->
+    <div class="metrics-strip">
+      <div class="metric-box">
+        <div class="metric-number">3200x2400</div>
+        <div class="metric-label">300 PPI E-Ink Carta 1300</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-number">9.2 ms</div>
+        <div class="metric-label">Ultra-Low Ink Latency</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-number">60 FPS</div>
+        <div class="metric-label">Cloud Manim Rendering</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-number">3 Weeks</div>
+        <div class="metric-label">Battery Capacity (6300mAh)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D EXPLODED ARCHITECTURE SHOWCASE SECTION -->
+  <section class="section" id="3d-architecture">
+    <div class="section-header">
+      <div class="badge-tag"><i class="fa-solid fa-microchip"></i> Internal Hardware</div>
+      <h2>Engineered Layer-by-Layer</h2>
+      <p>Precision disassembled components crafted for zero lag vector ink and local neural AI execution.</p>
+    </div>
+
+    <div class="exploded-showcase-container">
+      <div class="exploded-image-stage">
+        <img src="assets/exploded_3d.png" alt="Disassembled 3D Hardware Layers">
+      </div>
+
+      <div class="exploded-controls">
+        <h3>Component Inspector</h3>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Hover or click layer components to inspect technical materials:
+        </p>
+
+        <div class="exploded-layer-list">
+          <div class="layer-item-btn active">
+            <div>
+              <strong style="display: block;">1. Anti-Glare Etched Glass Top</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Micro-texture surface simulating real A4 paper friction</span>
+            </div>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+
+          <div class="layer-item-btn">
+            <div>
+              <strong style="display: block;">2. E-Ink Carta 1300 Flexible Screen</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">3200x2400 pixels • 16-level grayscale subpixel update</span>
+            </div>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+
+          <div class="layer-item-btn">
+            <div>
+              <strong style="display: block;">3. Wacom EMR 4096 Digitizer Layer</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Battery-free electromagnetic resonance pencil tracking</span>
+            </div>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+
+          <div class="layer-item-btn">
+            <div>
+              <strong style="display: block;">4. Octa-Core Neural Motherboard</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Dedicated SymPy STEM math coprocessor & 12GB RAM</span>
+            </div>
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE E-INK VS LCD COMPARISON SLIDER -->
+  <section class="section" id="comparison">
+    <div class="section-header">
+      <div class="badge-tag"><i class="fa-solid fa-eye"></i> Visual Comfort</div>
+      <h2>E-Ink Paper vs Traditional LCD Screen</h2>
+      <p>Drag the slider below to compare outdoor glare reflection vs Kestrel's zero-fatigue paper reading.</p>
+    </div>
+
+    <div class="comparison-slider-wrapper" id="comp-wrapper">
+      <div class="comparison-before">
+        <div style="text-align: center;">
+          <i class="fa-solid fa-sun" style="font-size: 3rem; margin-bottom: 12px; color: var(--accent-amber);"></i>
+          <h3>Standard LCD Display</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 6px;">Harsh backlight, heavy glare, battery drains in hours</p>
+        </div>
+      </div>
+
+      <div class="comparison-after" id="comp-after">
+        <div style="text-align: center; width: 100%;">
+          <i class="fa-solid fa-book-open-reader" style="font-size: 3rem; margin-bottom: 12px; color: #111;"></i>
+          <h3 style="color: #111;">Kestrel Zero-Glare Paper</h3>
+          <p style="font-size: 0.9rem; color: #444; margin-top: 6px;">100% Sunlight readable, zero eye strain, 3-week battery</p>
+        </div>
+      </div>
+
+      <div class="comparison-handle" id="comp-handle">
+        <div class="handle-circle"><i class="fa-solid fa-arrows-left-right"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES BREAKDOWN SECTION -->
+  <section class="section" id="features">
+    <div class="section-header">
+      <div class="badge-tag">Platform Features</div>
+      <h2>Engineered for Deep STEM Comprehension</h2>
+      <p>Built specifically for students, researchers, and engineers who demand precision ink and agentic problem solving.</p>
+    </div>
+
+    <div class="features-grid">
+
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-pen-nib"></i>
+        </div>
+        <h3>Infinite Freeform Canvas</h3>
+        <p>Smooth low-latency vector ink, pressure sensitivity, handwriting OCR recognition, floating sticky notes, and video overlays.</p>
+        <div class="chip-list">
+          <span class="chip">Vector Pen</span>
+          <span class="chip">Handwriting OCR</span>
+          <span class="chip">Sticky Notes</span>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+        </div>
+        <h3>Agentic Manim Video Generator</h3>
+        <p>Uses LangGraph LLM multi-agent workflow (Story Agent -> Validator -> CodeGen) to write raw 3Blue1Brown Python animations.</p>
+        <div class="chip-list">
+          <span class="chip">LangGraph</span>
+          <span class="chip">Manim CE</span>
+          <span class="chip">Python CodeGen</span>
+        </div>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3>Self-Healing CI Harness</h3>
+        <p>Compiles Python animation code in a sandbox. If rendering fails, catches error stack trace and auto-repairs code automatically.</p>
+        <div class="chip-list">
+          <span class="chip">CI Sandbox</span>
+          <span class="chip">Auto-Repair</span>
+          <span class="chip">Stacktrace Parse</span>
+        </div>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-database"></i>
+        </div>
+        <h3>Cross-Student Semantic Cache</h3>
+        <p>Qdrant vector database caches generated math videos across students. Re-uses pre-rendered HD video instantly on >0.92 cosine match.</p>
+        <div class="chip-list">
+          <span class="chip">Qdrant Vector</span>
+          <span class="chip">Sub-Second Lookup</span>
+          <span class="chip">GPU Saver</span>
+        </div>
+      </div>
+
+      <!-- Feature 5 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-calculator"></i>
+        </div>
+        <h3>SymPy STEM Symbolic Solver</h3>
+        <p>Solves symbolic integrals, derivatives, and matrix equations locally, generating interactive 2D function plot cards onto the canvas.</p>
+        <div class="chip-list">
+          <span class="chip">SymPy Engine</span>
+          <span class="chip">Calculus</span>
+          <span class="chip">Matplotlib</span>
+        </div>
+      </div>
+
+      <!-- Feature 6 -->
+      <div class="feature-card">
+        <div class="feature-icon-box">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <h3>Obsidian Tag Knowledge Graph</h3>
+        <p>Scans note cards for markdown tags (#calculus, #physics) and renders an interactive force-directed visual network of your study concepts.</p>
+        <div class="chip-list">
+          <span class="chip">Force-Directed</span>
+          <span class="chip">Obsidian Tags</span>
+          <span class="chip">Git Notes VCS</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PLAYGROUND SHOWCASE -->
+  <section class="section" id="interactive-sandbox">
+    <div class="section-header">
+      <div class="badge-tag">Interactive Playground</div>
+      <h2>Test Kestrel Software Engines Live</h2>
+      <p>Experience the exact tablet software algorithms right inside your web browser.</p>
+    </div>
+
+    <div class="demo-container">
+      
+      <!-- Demo Tabs Bar -->
+      <div class="demo-tabs">
+        <button class="demo-tab-btn active" data-tab="tab-canvas">
+          <i class="fa-solid fa-pen-ruler"></i> Infinite Vector Canvas
+        </button>
+        <button class="demo-tab-btn" data-tab="tab-agent">
+          <i class="fa-solid fa-robot"></i> Agentic Manim Pipeline
+        </button>
+        <button class="demo-tab-btn" data-tab="tab-solver">
+          <i class="fa-solid fa-square-root-variable"></i> STEM Math Solver
+        </button>
+        <button class="demo-tab-btn" data-tab="tab-graph">
+          <i class="fa-solid fa-network-wired"></i> Obsidian Knowledge Graph
+        </button>
+      </div>
+
+      <!-- TAB 1: INFINITE VECTOR CANVAS -->
+      <div class="tab-panel active" id="tab-canvas">
+        <div class="canvas-sandbox-wrapper">
+          
+          <div class="canvas-toolbar">
+            <div>
+              <div class="tool-group-title">Drawing Tool</div>
+              <div class="tool-btn-grid">
+                <button class="tool-icon-btn active" id="tool-pen"><i class="fa-solid fa-pen"></i> Pen</button>
+                <button class="tool-icon-btn" id="tool-eraser"><i class="fa-solid fa-eraser"></i> Eraser</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="tool-group-title">Ink Colors</div>
+              <div class="color-swatch-list">
+                <div class="color-swatch active" data-color="#111111" style="background: #111111;"></div>
+                <div class="color-swatch" data-color="#00f0ff" style="background: #00f0ff;"></div>
+                <div class="color-swatch" data-color="#ffb703" style="background: #ffb703;"></div>
+                <div class="color-swatch" data-color="#ef4444" style="background: #ef4444;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="tool-group-title">Canvas Actions</div>
+              <div style="display: flex; flex-direction: column; gap: 8px;">
+                <button class="btn-secondary" id="btn-clear-canvas"><i class="fa-solid fa-trash-can"></i> Clear</button>
+                <button class="btn-secondary" id="btn-stamp-latex"><i class="fa-solid fa-infinity"></i> Stamp LaTeX</button>
+                <button class="btn-primary" id="btn-trigger-video" style="padding: 10px 14px; font-size: 0.85rem;">
+                  <i class="fa-solid fa-film"></i> Overlay Video
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="canvas-screen-area">
+            <canvas id="drawing-canvas"></canvas>
+            
+            <div class="canvas-overlay-video" id="overlay-video">
+              <header>
+                <span><i class="fa-solid fa-video"></i> Fourier Series (Manim)</span>
+                <span id="close-video-overlay" style="cursor: pointer;">&times;</span>
+              </header>
+              <video autoplay loop muted playsinline>
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TAB 2: AGENTIC MANIM PIPELINE -->
+      <div class="tab-panel" id="tab-agent">
+        <div class="pipeline-visualizer">
+          
+          <div class="agent-graph-flow">
+            <div class="agent-node-card" id="node-embed">
+              <div class="node-info">
+                <h4>1. Document Embedder Node</h4>
+                <p>Chunk PDF text & generate Gemini 768d vector embeddings into Qdrant</p>
+              </div>
+              <div class="node-status-indicator"><i class="fa-solid fa-check"></i></div>
+            </div>
+
+            <div class="agent-node-card" id="node-story">
+              <div class="node-info">
+                <h4>2. Visual Storyboard Agent</h4>
+                <p>Synthesize educational scene flow, math formulas, and 3B1B visual cues</p>
+              </div>
+              <div class="node-status-indicator"><i class="fa-solid fa-check"></i></div>
+            </div>
+
+            <div class="agent-node-card" id="node-codegen">
+              <div class="node-info">
+                <h4>3. Python CodeGen Agent</h4>
+                <p>Generate executable Manim CE script (Create, Transform, FadeOut)</p>
+              </div>
+              <div class="node-status-indicator"><i class="fa-solid fa-check"></i></div>
+            </div>
+
+            <div class="agent-node-card" id="node-ci">
+              <div class="node-info">
+                <h4>4. Self-Healing CI Harness</h4>
+                <p>Execute sandbox build. Auto-repair stack traces on exception (Max 3)</p>
+              </div>
+              <div class="node-status-indicator"><i class="fa-solid fa-check"></i></div>
+            </div>
+
+            <div class="agent-node-card" id="node-render">
+              <div class="node-info">
+                <h4>5. GPU Cloud Renderer (Modal A10G)</h4>
+                <p>Compile 60FPS 1080p MP4 & index prompt fingerprint into vector cache</p>
+              </div>
+              <div class="node-status-indicator"><i class="fa-solid fa-check"></i></div>
+            </div>
+
+            <button class="btn-primary" id="btn-run-agent" style="margin-top: 12px;">
+              <i class="fa-solid fa-play"></i> Run Agentic Video Generation
+            </button>
+          </div>
+
+          <div class="terminal-box">
+            <div class="terminal-header">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+              <span style="color: var(--text-dim); margin-left: 8px;">LangGraph Execution Console</span>
+            </div>
+            <div class="terminal-logs" id="terminal-logs">
+              <div class="log-line">[SYSTEM] Kestrel LangGraph v4.2 Initialized</div>
+              <div class="log-line">[INFO] Ready. Click 'Run Agentic Video Generation' to start.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TAB 3: STEM MATH SOLVER -->
+      <div class="tab-panel" id="tab-solver">
+        <div class="solver-container">
+          
+          <div class="solver-controls">
+            <h3>SymPy Symbolic Math & Plot Generator</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Input mathematical equations or calculus operators. SymPy derives symbolic output and computes high-resolution function curve coordinates.
+            </p>
+
+            <div class="math-input-group">
+              <input type="text" class="math-input" id="solver-input" value="d/dx (x^3 - 3*x)">
+              <button class="btn-primary" id="btn-solve-math"><i class="fa-solid fa-bolt"></i> Solve</button>
+            </div>
+
+            <div>
+              <div class="tool-group-title">Try Presets:</div>
+              <div class="preset-pills">
+                <button class="preset-pill" data-eq="d/dx (x^3 - 3*x)">Derivative: d/dx (x³ - 3x)</button>
+                <button class="preset-pill" data-eq="integral(sin(x))">Integral: ∫ sin(x) dx</button>
+                <button class="preset-pill" data-eq="solve(x^2 - 4 = 0)">Roots: x² - 4 = 0</button>
+                <button class="preset-pill" data-eq="plot(x^2 - 2*x - 3)">Parabola: x² - 2x - 3</button>
+              </div>
+            </div>
+
+            <div class="solver-output-box">
+              <div style="font-size: 0.8rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em;">Symbolic Solution</div>
+              <div class="latex-display" id="solver-latex-result">
+                \frac{d}{dx}\left(x^3 - 3x\right) = 3x^2 - 3
+              </div>
+              <div style="font-size: 0.85rem; color: var(--accent-green);" id="solver-status">
+                ✓ Solved in 14ms via local SymPy core
+              </div>
+            </div>
+          </div>
+
+          <div class="plot-canvas-area">
+            <canvas id="plot-canvas"></canvas>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TAB 4: OBSIDIAN KNOWLEDGE GRAPH -->
+      <div class="tab-panel" id="tab-graph">
+        <div class="graph-viewport-wrapper">
+          <svg id="knowledge-graph-svg"></svg>
+          
+          <div class="graph-legend">
+            <div><span style="color: var(--accent-cyan);">●</span> Markdown Tag</div>
+            <div><span style="color: #ffb703;">●</span> Notebook Card</div>
+            <div><span style="color: #06d6a0;">●</span> PDF Source Quote</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPECIFICATIONS TABLE -->
+  <section class="section" id="specs">
+    <div class="section-header">
+      <div class="badge-tag">Technical Specs</div>
+      <h2>Hardware & System Architecture</h2>
+      <p>Built with zero compromises for seamless indoor/outdoor reading and lightning fast AI compute.</p>
+    </div>
+
+    <div class="specs-container">
+      
+      <div class="spec-category-card">
+        <h3><i class="fa-solid fa-tv"></i> E-Ink Display</h3>
+        <ul class="spec-list">
+          <li class="spec-item"><span class="spec-label">Screen Size</span><span class="spec-value">13.3" Diagonal</span></li>
+          <li class="spec-item"><span class="spec-label">Panel Tech</span><span class="spec-value">E-Ink Carta 1300 Flexible</span></li>
+          <li class="spec-item"><span class="spec-label">Resolution</span><span class="spec-value">3200 x 2400 (300 PPI)</span></li>
+          <li class="spec-item"><span class="spec-label">Glass</span><span class="spec-value">Matte Etched Zero-Glare</span></li>
+        </ul>
+      </div>
+
+      <div class="spec-category-card">
+        <h3><i class="fa-solid fa-microchip"></i> Processing & AI</h3>
+        <ul class="spec-list">
+          <li class="spec-item"><span class="spec-label">SOC Processor</span><span class="spec-value">Octa-Core 2.8GHz Neural</span></li>
+          <li class="spec-item"><span class="spec-label">Memory</span><span class="spec-value">12GB LPDDR5</span></li>
+          <li class="spec-item"><span class="spec-label">Storage</span><span class="spec-value">256GB / 512GB NVMe</span></li>
+          <li class="spec-item"><span class="spec-label">Cloud GPU Engine</span><span class="spec-value">Modal Serverless A10G</span></li>
+        </ul>
+      </div>
+
+      <div class="spec-category-card">
+        <h3><i class="fa-solid fa-pen-fancy"></i> Stylus & Battery</h3>
+        <ul class="spec-list">
+          <li class="spec-item"><span class="spec-label">Digitizer Tech</span><span class="spec-value">Wacom EMR 4096 Levels</span></li>
+          <li class="spec-item"><span class="spec-label">Ink Latency</span><span class="spec-value">9.2 ms Ultra Fast</span></li>
+          <li class="spec-item"><span class="spec-label">Battery Capacity</span><span class="spec-value">6300 mAh (3 Weeks)</span></li>
+          <li class="spec-item"><span class="spec-label">Weight</span><span class="spec-value">440g Thin Aluminum</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRICING / PRE-ORDER SECTION -->
+  <section class="section" id="pricing">
+    <div class="section-header">
+      <div class="badge-tag">Reserve Yours</div>
+      <h2>Pre-Order Kestrel Today</h2>
+      <p>Includes free lifetime cloud GPU agent credits for Manim video compilation.</p>
+    </div>
+
+    <div class="pricing-grid">
+      
+      <div class="pricing-card">
+        <div>
+          <h3>Kestrel 10.3" Edition</h3>
+          <p style="color: var(--text-muted); margin-top: 6px;">Portable study companion with full vector canvas.</p>
+          <div class="price-tag">$499 <span>/ USD</span></div>
+          <ul class="spec-list">
+            <li class="spec-item"><span class="spec-label">Display</span><span class="spec-value">10.3" E-Ink Carta</span></li>
+            <li class="spec-item"><span class="spec-label">Storage</span><span class="spec-value">128GB NVMe</span></li>
+            <li class="spec-item"><span class="spec-label">Stylus</span><span class="spec-value">Standard EMR Pen</span></li>
+            <li class="spec-item"><span class="spec-label">AI GPU Credits</span><span class="spec-value">1,000 Video Renders/mo</span></li>
+          </ul>
+        </div>
+        <button class="btn-secondary open-preorder-modal" data-tier="10.3 Inch ($499)" style="margin-top: 30px; width: 100%;">
+          Pre-Order 10.3"
+        </button>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="badge-popular">Most Popular</div>
+        <div>
+          <h3>Kestrel 13.3" Pro Edition</h3>
+          <p style="color: var(--text-muted); margin-top: 6px;">Full A4 paper size canvas for serious STEM work.</p>
+          <div class="price-tag">$799 <span>/ USD</span></div>
+          <ul class="spec-list">
+            <li class="spec-item"><span class="spec-label">Display</span><span class="spec-value">13.3" 300PPI Carta 1300</span></li>
+            <li class="spec-item"><span class="spec-label">Storage</span><span class="spec-value">512GB High Speed</span></li>
+            <li class="spec-item"><span class="spec-label">Stylus</span><span class="spec-value">EMR Pro Pen with Eraser</span></li>
+            <li class="spec-item"><span class="spec-label">AI GPU Credits</span><span class="spec-value">Unlimited Manim Videos</span></li>
+          </ul>
+        </div>
+        <button class="btn-primary open-preorder-modal" data-tier="13.3 Inch Pro ($799)" style="margin-top: 30px; width: 100%;">
+          Pre-Order 13.3" Pro
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRE-ORDER MODAL -->
+  <div class="modal-backdrop" id="preorder-modal">
+    <div class="modal-card">
+      <button class="close-modal-btn" id="close-modal">&times;</button>
+      <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Reserve Kestrel Tablet</h3>
+      <p style="color: var(--text-muted); margin-bottom: 24px;" id="modal-tier-subtitle">Selected: Kestrel 13.3" Pro Edition</p>
+
+      <form id="preorder-form" onsubmit="event.preventDefault(); alert('Thank you for reserving your Kestrel E-Ink STEM Tablet! A confirmation email has been dispatched.'); document.getElementById('preorder-modal').classList.remove('active');">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <div>
+            <label style="font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 6px;">Full Name</label>
+            <input type="text" required class="math-input" style="width: 100%;" placeholder="Dr. Ada Lovelace">
+          </div>
+          <div>
+            <label style="font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 6px;">Email Address</label>
+            <input type="email" required class="math-input" style="width: 100%;" placeholder="ada@mit.edu">
+          </div>
+          <div>
+            <label style="font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 6px;">Stylus Preference</label>
+            <select class="math-input" style="width: 100%; cursor: pointer;">
+              <option>Wacom EMR Pro Stylus (Includes Tail Eraser)</option>
+              <option>Wacom Metallic Stylus Heavy Weight</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary" style="margin-top: 12px; padding: 14px;">
+            Complete Reservation ($0 Deposit)
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div style="margin-bottom: 20px;">
+      <a href="#" class="brand-logo" style="justify-content: center;">
+        <div class="logo-icon">K</div>
+        <span>KESTREL</span>
+      </a>
+    </div>
+    <p>© 2026 Kestrel AI Technologies, Inc. Built for STEM scholars everywhere.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
